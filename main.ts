@@ -1,3 +1,4 @@
+// The porch light stays on while the rain eases.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const excuse =
